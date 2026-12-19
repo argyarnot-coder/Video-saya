@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        range: ["1-256", "257-512", "513-768", "769-1024", "1025-1278"]
+        range: ["1-10"]
     steps:
       - uses: actions/checkout@v4
       - name: Pasang alat dan pustaka Blender

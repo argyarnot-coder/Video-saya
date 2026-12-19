@@ -1,0 +1,25 @@
+{
+ "bodies": {
+  "hero": "body_newsboy",
+  "kecil": "body_folk_03",
+  "tua": "body_folk_08",
+  "bayang_*": [
+   "body_newsboy",
+   "body_folk_03",
+   "body_folk_08"
+  ],
+  "crowd_*": [
+   "body_folk_01",
+   "body_folk_02",
+   "body_folk_04",
+   "body_folk_06",
+   "body_folk_07",
+   "body_folk_09"
+  ]
+ },
+ "legs": {
+  "hero": "boots",
+  "tua": "boots"
+ },
+ "body_h": 0.64
+}
